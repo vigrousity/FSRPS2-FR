@@ -2,17 +2,12 @@
 
 Ce patch met en français la version PS2 de Flower, Sun and Rain (Hana to Taiyou to Ame to).
 Le texte est celui de la traduction française officielle de la version Nintendo DS européenne,
-reporté dans le jeu PS2. L'opening est sous-titré en français (romaji + kanji + traduction).
 
 ![Alt text](https://i.ibb.co/rKFCLZft/image.pnghttps://i.ibb.co/rKFCLZft/image.png)
 
-Aucun fichier du jeu n'est fourni : il vous faut votre propre ISO.
 
-
-ISO de départ
+ISO
 -------------
-Le patch s'applique sur l'ISO japonaise déjà patchée en anglais (patch anglais v1.0 de Patchbay Works) :
-
   Hana to Taiyou to Ame to (English v1.0).iso
   Taille : 3 759 833 088 octets
   MD5    : 88763D058A8B85F1FC0CBE8617E1BE59
